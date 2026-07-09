@@ -1,0 +1,65 @@
+{
+  "features": [
+    "cpu_usage_percent",
+    "ram_usage_percent",
+    "disk_usage_percent",
+    "network_usage_percent",
+    "active_jobs",
+    "idle_time_minutes",
+    "power_consumption_watts",
+    "temperature_celsius"
+  ],
+  "classes": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "feature_ranges": {
+    "cpu_usage_percent": {
+      "min": 1.0,
+      "max": 100.0
+    },
+    "ram_usage_percent": {
+      "min": 1.0,
+      "max": 100.0
+    },
+    "disk_usage_percent": {
+      "min": 1.0,
+      "max": 100.0
+    },
+    "network_usage_percent": {
+      "min": 1.0,
+      "max": 100.0
+    },
+    "active_jobs": {
+      "min": 0.0,
+      "max": 19.0
+    },
+    "idle_time_minutes": {
+      "min": 0.0,
+      "max": 600.0
+    },
+    "power_consumption_watts": {
+      "min": 60.0,
+      "max": 539.0
+    },
+    "temperature_celsius": {
+      "min": 20.0,
+      "max": 95.0
+    }
+  },
+  "models": {
+    "Logistic Regression": {
+      "file": "model_logreg.pkl",
+      "f1_test": 0.9992
+    },
+    "Decision Tree": {
+      "file": "model_tree.pkl",
+      "f1_test": 0.9606
+    },
+    "Random Forest": {
+      "file": "model_rf.pkl",
+      "f1_test": 0.9772
+    }
+  }
+}
